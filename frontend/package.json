@@ -17,7 +17,7 @@
     "react-dom": "^19.2.8",
     "react-helmet-async": "^3.0.0",
     "react-markdown": "^10.1.0",
-    "react-router": "^7.18.2",
+    "react-router": "^7.18.5",
     "remark-directive": "^4.0.0",
     "tailwindcss": "^4.3.3",
     "unist-util-visit": "^5.1.0"
